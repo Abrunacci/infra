@@ -20,7 +20,7 @@ repos:
       - id: gitleaks
 
   - repo: https://github.com/antonbabenko/pre-commit-terraform
-    rev: b9e409b0fee34ee0eee7e6f6a407061f15032926  # frozen: v1.109.5
+    rev: dffa0ea7d094c199ffff7baa428deaf423d1a700  # frozen: v1.109.6
     hooks:
       - id: terraform_fmt
       # Runs `terraform init -backend=false`: never touches the remote state.
@@ -40,7 +40,7 @@ repos:
 
   # projects.yml against projects.schema.json, and the schema against its metaschema.
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: a76b92851fc9eede9f9bc4073eb55202f34eb0df  # frozen: 0.39.0
+    rev: 5cd68003238a7d47422b94d96a5fa492667cc92c  # frozen: 0.40.0
     hooks:
       - id: check-jsonschema
         name: Validate projects.yml
